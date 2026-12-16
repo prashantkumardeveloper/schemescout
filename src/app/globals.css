@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --navy: #0f2942;
+  --emerald: #059669;
+  --card: #ffffff;
+  --border: #e2e8f0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", "Segoe UI", "Nirmala UI", "Noto Sans Devanagari", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth focus ring */
+*:focus-visible {
+  outline: 2px solid #059669;
+  outline-offset: 2px;
+}

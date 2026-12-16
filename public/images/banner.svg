@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" fill="none">
+  <rect width="1200" height="420" rx="24" fill="#0F2942"/>
+  <circle cx="1060" cy="70" r="180" fill="#059669" fill-opacity="0.14"/>
+  <circle cx="140" cy="370" r="140" fill="#10B981" fill-opacity="0.10"/>
+
+  <!-- Emblem -->
+  <rect x="76" y="76" width="76" height="76" rx="18" fill="#133859" stroke="#10B981" stroke-width="2.5"/>
+  <path d="M114 92L134 101V115C134 127 125.4 137.4 114 141C102.6 137.4 94 127 94 115V101L114 92Z" fill="#0F2942" stroke="#34D399" stroke-width="2.2"/>
+  <path d="M106 116L111.5 121.5L123 109" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Title -->
+  <text x="174" y="114" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="800">Scheme<tspan fill="#34D399">Scout</tspan></text>
+  <text x="174" y="146" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="500">Discover Benefits. Simplify Eligibility. Empower Every Household.</text>
+
+  <!-- Feature Pills -->
+  <rect x="76" y="200" width="248" height="140" rx="16" fill="#163757" stroke="#2B5278"/>
+  <text x="98" y="238" fill="#34D399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">DETERMINISTIC ENGINE</text>
+  <text x="98" y="268" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Explainable Rules</text>
+  <text x="98" y="294" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Versioned JSONB criteria</text>
+  <text x="98" y="314" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">with zero AI guesswork</text>
+
+  <rect x="344" y="200" width="248" height="140" rx="16" fill="#163757" stroke="#2B5278"/>
+  <text x="366" y="238" fill="#34D399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">DOCUMENT VAULT</text>
+  <text x="366" y="268" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Private Inventory</text>
+  <text x="366" y="294" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">10 certificate categories</text>
+  <text x="366" y="314" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">&amp; missing-doc guidance</text>
+
+  <rect x="612" y="200" width="248" height="140" rx="16" fill="#163757" stroke="#2B5278"/>
+  <text x="634" y="238" fill="#34D399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">BILINGUAL AI (EN / HI)</text>
+  <text x="634" y="268" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">SchemeScout Assistant</text>
+  <text x="634" y="294" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Plain-language summaries</text>
+  <text x="634" y="314" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">in English &amp; हिंदी</text>
+
+  <rect x="880" y="200" width="244" height="140" rx="16" fill="#163757" stroke="#2B5278"/>
+  <text x="902" y="238" fill="#34D399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">CSC &amp; ADMIN RBAC</text>
+  <text x="902" y="268" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Multi-Household Ops</text>
+  <text x="902" y="294" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Human-reviewed drafts,</text>
+  <text x="902" y="314" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">audit logs &amp; tracking</text>
+
+  <text x="76" y="384" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Independent Informational Welfare Platform  •  Developed by Prashant Kumar</text>
+</svg>
