@@ -5,7 +5,8 @@
   "description": "SchemeScout – AI-Powered Government Scheme Discovery & Household Benefits Management Platform",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma generate && next build",
+    "postinstall": "prisma generate",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
@@ -20,6 +21,7 @@
   "dependencies": {
     "@hookform/resolvers": "^5.0.1",
     "@prisma/client": "^6.6.0",
+    "@vercel/blob": "^3.0.1",
     "bcryptjs": "^3.0.2",
     "bullmq": "^5.49.2",
     "clsx": "^2.1.1",
