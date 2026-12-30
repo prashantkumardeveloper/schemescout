@@ -17,6 +17,12 @@
 </p>
 
 <p align="center">
+  <a href="https://schemescout.vercel.app">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20SchemeScout-16A34A?style=for-the-badge&logo=vercel" alt="Live Demo" />
+  </a>
+</p>
+
+<p align="center">
   <img src="public/images/banner.svg" alt="SchemeScout Banner" width="100%" />
 </p>
 
@@ -26,6 +32,7 @@
 
 ## Table of Contents
 
+- [🚀 Live Demo](#-live-demo)
 - [Project Overview](#project-overview)
 - [Real-World Problem Statement](#real-world-problem-statement)
 - [Proposed Solution](#proposed-solution)
@@ -43,6 +50,18 @@
 - [Future Improvements](#future-improvements)
 - [Developer Contact & Support](#developer-contact--support)
 - [License](#license)
+
+---
+
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20SchemeScout-16A34A?style=for-the-badge&logo=vercel)](https://schemescout.vercel.app)
+
+- **Production URL:** [https://schemescout.vercel.app](https://schemescout.vercel.app)
+
+SchemeScout is an AI-assisted government scheme discovery and household benefits management platform helping families, CSC operators, and NGO workers discover eligible welfare schemes via deterministic rules, identify missing documents, and track applications in English and Hindi.
+
+> **Disclaimer:** SchemeScout is an **independent informational platform** and is **not** an official government portal.
 
 ---
 
@@ -292,12 +311,18 @@ npm run db:seed
 npm run dev
 ```
 
-Visit [http://localhost:3000](http://localhost:3000).
+Visit [http://localhost:3000](http://localhost:3000). Local seed accounts are defined in [`prisma/seed.ts`](prisma/seed.ts) for development testing.
 
-**Seeded Synthetic Demo Accounts** (Password for all: `Demo@12345`):
-- Citizen: `citizen@schemescout.demo`
-- CSC Operator: `operator@schemescout.demo`
-- Admin: `admin@schemescout.demo`
+---
+
+## Production Deployment (GitHub → Vercel)
+
+SchemeScout is connected to **Vercel** via automatic GitHub CI/CD on the `main` branch:
+
+1. **GitHub Integration:** Every push to `main` on `prashantkumardeveloper/schemescout` triggers a production build (`prisma generate && next build`) on Vercel.
+2. **Managed PostgreSQL:** Backed by **Neon PostgreSQL** with Prisma migrations (`npx prisma migrate deploy`).
+3. **Private Document Storage:** Production uploads use **Vercel Blob (`access: "private"`)** via `BLOB_READ_WRITE_TOKEN` and are served exclusively through authenticated RBAC downloads (`/api/documents/[id]/download`).
+4. **Environment Configuration:** Production secrets (`DATABASE_URL`, `AUTH_SECRET`, `BLOB_READ_WRITE_TOKEN`, etc.) are managed in Vercel Project Settings and never committed to Git.
 
 ---
 

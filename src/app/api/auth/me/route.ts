@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { getSessionUser, requireAuth, setSessionCookie } from "@/lib/auth";
+import { getSessionUser, setSessionCookie } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { handleApiError } from "@/lib/api-helpers";
 
@@ -11,8 +11,11 @@ export async function GET() {
 
 export async function PATCH(request: Request) {
   try {
-    const user = await requireAuth();
     const body = z.object({ preferredLanguage: z.enum(["en", "hi"]) }).parse(await request.json());
+    const user = await getSessionUser();
+    if (!user) {
+      return NextResponse.json({ user: null, preferredLanguage: body.preferredLanguage });
+    }
 
     await prisma.user.update({
       where: { id: user.userId },
